@@ -20,6 +20,8 @@ class MetaScraper:
         self.options.add_argument('--no-sandbox')
         self.options.add_argument('--window-size=1920,1080')
         self.options.add_argument('user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)')
+        self.options.add_argument('--log-level=3')
+        self.options.add_experimental_option('excludeSwitches', ['enable-logging'])
 
     def fetch_comp(self, url: str) -> List[Dict]:
         """
