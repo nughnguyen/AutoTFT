@@ -1,0 +1,892 @@
+{
+  "TFTSet16": [
+    {
+      "display_name": "Tristana",
+      "team_planner_code": 735
+    },
+    {
+      "display_name": "Lulu",
+      "team_planner_code": 736
+    },
+    {
+      "display_name": "Teemo",
+      "team_planner_code": 800
+    },
+    {
+      "display_name": "Rumble",
+      "team_planner_code": 801
+    },
+    {
+      "display_name": "Nautilus",
+      "team_planner_code": 802
+    },
+    {
+      "display_name": "Twisted Fate",
+      "team_planner_code": 803
+    },
+    {
+      "display_name": "Gangplank",
+      "team_planner_code": 804
+    },
+    {
+      "display_name": "Illaoi",
+      "team_planner_code": 812
+    },
+    {
+      "display_name": "Miss Fortune",
+      "team_planner_code": 813
+    },
+    {
+      "display_name": "Sion",
+      "team_planner_code": 814
+    },
+    {
+      "display_name": "Briar",
+      "team_planner_code": 815
+    },
+    {
+      "display_name": "Draven",
+      "team_planner_code": 817
+    },
+    {
+      "display_name": "Ambessa",
+      "team_planner_code": 818
+    },
+    {
+      "display_name": "Zoe",
+      "team_planner_code": 819
+    },
+    {
+      "display_name": "Leona",
+      "team_planner_code": 820
+    },
+    {
+      "display_name": "Aphelios",
+      "team_planner_code": 821
+    },
+    {
+      "display_name": "Taric",
+      "team_planner_code": 822
+    },
+    {
+      "display_name": "Jarvan IV",
+      "team_planner_code": 824
+    },
+    {
+      "display_name": "Sona",
+      "team_planner_code": 826
+    },
+    {
+      "display_name": "Garen",
+      "team_planner_code": 828
+    },
+    {
+      "display_name": "Lux",
+      "team_planner_code": 829
+    },
+    {
+      "display_name": "Anivia",
+      "team_planner_code": 830
+    },
+    {
+      "display_name": "Ashe",
+      "team_planner_code": 831
+    },
+    {
+      "display_name": "Braum",
+      "team_planner_code": 832
+    },
+    {
+      "display_name": "Lissandra",
+      "team_planner_code": 833
+    },
+    {
+      "display_name": "Milio",
+      "team_planner_code": 834
+    },
+    {
+      "display_name": "Neeko",
+      "team_planner_code": 835
+    },
+    {
+      "display_name": "Jinx",
+      "team_planner_code": 840
+    },
+    {
+      "display_name": "Caitlyn",
+      "team_planner_code": 841
+    },
+    {
+      "display_name": "Vi",
+      "team_planner_code": 843
+    },
+    {
+      "display_name": "Seraphine",
+      "team_planner_code": 844
+    },
+    {
+      "display_name": "Yasuo",
+      "team_planner_code": 845
+    },
+    {
+      "display_name": "Ahri",
+      "team_planner_code": 847
+    },
+    {
+      "display_name": "Wukong",
+      "team_planner_code": 848
+    },
+    {
+      "display_name": "Shen",
+      "team_planner_code": 849
+    },
+    {
+      "display_name": "Malzahar",
+      "team_planner_code": 850
+    },
+    {
+      "display_name": "Rek'Sai",
+      "team_planner_code": 851
+    },
+    {
+      "display_name": "Cho'Gath",
+      "team_planner_code": 852
+    },
+    {
+      "display_name": "Kog'Maw",
+      "team_planner_code": 853
+    },
+    {
+      "display_name": "Annie",
+      "team_planner_code": 854
+    },
+    {
+      "display_name": "Ornn",
+      "team_planner_code": 855
+    },
+    {
+      "display_name": "Kindred",
+      "team_planner_code": 856
+    },
+    {
+      "display_name": "Azir",
+      "team_planner_code": 857
+    },
+    {
+      "display_name": "Zilean",
+      "team_planner_code": 858
+    },
+    {
+      "display_name": "Fiddlesticks",
+      "team_planner_code": 859
+    },
+    {
+      "display_name": "Shyvana",
+      "team_planner_code": 861
+    },
+    {
+      "display_name": "Galio",
+      "team_planner_code": 863
+    },
+    {
+      "display_name": "Tahm Kench",
+      "team_planner_code": 864
+    },
+    {
+      "display_name": "Sejuani",
+      "team_planner_code": 865
+    },
+    {
+      "display_name": "Sett",
+      "team_planner_code": 866
+    },
+    {
+      "display_name": "Brock",
+      "team_planner_code": 867
+    },
+    {
+      "display_name": "T-Hex",
+      "team_planner_code": 869
+    },
+    {
+      "display_name": "Bel'Veth",
+      "team_planner_code": 870
+    },
+    {
+      "display_name": "Singed",
+      "team_planner_code": 871
+    },
+    {
+      "display_name": "Aurelion Sol",
+      "team_planner_code": 872
+    },
+    {
+      "display_name": "Veigar",
+      "team_planner_code": 873
+    },
+    {
+      "display_name": "Baron Nashor",
+      "team_planner_code": 874
+    },
+    {
+      "display_name": "Darius",
+      "team_planner_code": 875
+    },
+    {
+      "display_name": "Yone",
+      "team_planner_code": 876
+    },
+    {
+      "display_name": "Warwick",
+      "team_planner_code": 877
+    },
+    {
+      "display_name": "Fizz",
+      "team_planner_code": 878
+    },
+    {
+      "display_name": "Poppy",
+      "team_planner_code": 879
+    },
+    {
+      "display_name": "Kennen",
+      "team_planner_code": 880
+    },
+    {
+      "display_name": "Ziggs",
+      "team_planner_code": 881
+    },
+    {
+      "display_name": "Aatrox",
+      "team_planner_code": 882
+    },
+    {
+      "display_name": "Volibear",
+      "team_planner_code": 883
+    },
+    {
+      "display_name": "Jhin",
+      "team_planner_code": 884
+    },
+    {
+      "display_name": "Sylas",
+      "team_planner_code": 18
+    },
+    {
+      "display_name": "Ryze",
+      "team_planner_code": 19
+    },
+    {
+      "display_name": "Nidalee",
+      "team_planner_code": 20
+    },
+    {
+      "display_name": "Tryndamere",
+      "team_planner_code": 17
+    },
+    {
+      "display_name": "Rift Herald",
+      "team_planner_code": 22
+    },
+    {
+      "display_name": "Mel",
+      "team_planner_code": 25
+    },
+    {
+      "display_name": "Graves",
+      "team_planner_code": 39
+    },
+    {
+      "display_name": "Skarner",
+      "team_planner_code": 26
+    },
+    {
+      "display_name": "Diana",
+      "team_planner_code": 35
+    },
+    {
+      "display_name": "Kai'Sa",
+      "team_planner_code": 27
+    },
+    {
+      "display_name": "Renekton",
+      "team_planner_code": 28
+    },
+    {
+      "display_name": "Nasus",
+      "team_planner_code": 34
+    },
+    {
+      "display_name": "Xerath",
+      "team_planner_code": 31
+    },
+    {
+      "display_name": "Thresh",
+      "team_planner_code": 33
+    },
+    {
+      "display_name": "Gwen",
+      "team_planner_code": 29
+    },
+    {
+      "display_name": "Kalista",
+      "team_planner_code": 30
+    },
+    {
+      "display_name": "LeBlanc",
+      "team_planner_code": 23
+    },
+    {
+      "display_name": "Viego",
+      "team_planner_code": 36
+    },
+    {
+      "display_name": "Ekko",
+      "team_planner_code": 21
+    },
+    {
+      "display_name": "Bard",
+      "team_planner_code": 24
+    },
+    {
+      "display_name": "Vayne",
+      "team_planner_code": 4
+    },
+    {
+      "display_name": "Yunara",
+      "team_planner_code": 42
+    },
+    {
+      "display_name": "Swain",
+      "team_planner_code": 37
+    },
+    {
+      "display_name": "Xin Zhao",
+      "team_planner_code": 16
+    },
+    {
+      "display_name": "Yorick",
+      "team_planner_code": 15
+    },
+    {
+      "display_name": "Orianna",
+      "team_planner_code": 43
+    },
+    {
+      "display_name": "Qiyana",
+      "team_planner_code": 44
+    },
+    {
+      "display_name": "Loris",
+      "team_planner_code": 32
+    },
+    {
+      "display_name": "Blitzcrank",
+      "team_planner_code": 842
+    },
+    {
+      "display_name": "Dr. Mundo",
+      "team_planner_code": 47
+    },
+    {
+      "display_name": "Zaahen",
+      "team_planner_code": 48
+    },
+    {
+      "display_name": "Lucian & Senna",
+      "team_planner_code": 52
+    },
+    {
+      "display_name": "Kobuko & Yuumi",
+      "team_planner_code": 53
+    }
+  ],
+  "TFTSet4_Act2": [
+    {
+      "display_name": "Aatrox",
+      "team_planner_code": 13
+    },
+    {
+      "display_name": "Nasus",
+      "team_planner_code": 14
+    },
+    {
+      "display_name": "Akali",
+      "team_planner_code": 15
+    },
+    {
+      "display_name": "Annie",
+      "team_planner_code": 16
+    },
+    {
+      "display_name": "Tristana",
+      "team_planner_code": 17
+    },
+    {
+      "display_name": "Azir",
+      "team_planner_code": 18
+    },
+    {
+      "display_name": "Diana",
+      "team_planner_code": 19
+    },
+    {
+      "display_name": "Elise",
+      "team_planner_code": 20
+    },
+    {
+      "display_name": "Morgana",
+      "team_planner_code": 21
+    },
+    {
+      "display_name": "Zed",
+      "team_planner_code": 22
+    },
+    {
+      "display_name": "Garen",
+      "team_planner_code": 23
+    },
+    {
+      "display_name": "Kindred",
+      "team_planner_code": 24
+    },
+    {
+      "display_name": "Irelia",
+      "team_planner_code": 25
+    },
+    {
+      "display_name": "Janna",
+      "team_planner_code": 26
+    },
+    {
+      "display_name": "Ornn",
+      "team_planner_code": 27
+    },
+    {
+      "display_name": "Shyvana",
+      "team_planner_code": 28
+    },
+    {
+      "display_name": "Swain",
+      "team_planner_code": 29
+    },
+    {
+      "display_name": "Kalista",
+      "team_planner_code": 31
+    },
+    {
+      "display_name": "Kennen",
+      "team_planner_code": 32
+    },
+    {
+      "display_name": "Samira",
+      "team_planner_code": 33
+    },
+    {
+      "display_name": "Lee Sin",
+      "team_planner_code": 34
+    },
+    {
+      "display_name": "Aurelion Sol",
+      "team_planner_code": 35
+    },
+    {
+      "display_name": "Cho'Gath",
+      "team_planner_code": 36
+    },
+    {
+      "display_name": "Xayah",
+      "team_planner_code": 37
+    },
+    {
+      "display_name": "Maokai",
+      "team_planner_code": 38
+    },
+    {
+      "display_name": "Vladimir",
+      "team_planner_code": 39
+    },
+    {
+      "display_name": "Olaf",
+      "team_planner_code": 41
+    },
+    {
+      "display_name": "Nidalee",
+      "team_planner_code": 42
+    },
+    {
+      "display_name": "Pyke",
+      "team_planner_code": 43
+    },
+    {
+      "display_name": "Nunu & Willump",
+      "team_planner_code": 44
+    },
+    {
+      "display_name": "Kayle",
+      "team_planner_code": 45
+    },
+    {
+      "display_name": "Sejuani",
+      "team_planner_code": 46
+    },
+    {
+      "display_name": "Sett",
+      "team_planner_code": 47
+    },
+    {
+      "display_name": "Shen",
+      "team_planner_code": 48
+    },
+    {
+      "display_name": "Vi",
+      "team_planner_code": 49
+    },
+    {
+      "display_name": "Sivir",
+      "team_planner_code": 50
+    },
+    {
+      "display_name": "Talon",
+      "team_planner_code": 51
+    },
+    {
+      "display_name": "Teemo",
+      "team_planner_code": 52
+    },
+    {
+      "display_name": "Neeko",
+      "team_planner_code": 53
+    },
+    {
+      "display_name": "Darius",
+      "team_planner_code": 54
+    },
+    {
+      "display_name": "Twisted Fate",
+      "team_planner_code": 55
+    },
+    {
+      "display_name": "Nautilus",
+      "team_planner_code": 56
+    },
+    {
+      "display_name": "Veigar",
+      "team_planner_code": 57
+    },
+    {
+      "display_name": "Wukong",
+      "team_planner_code": 58
+    },
+    {
+      "display_name": "Lulu",
+      "team_planner_code": 59
+    },
+    {
+      "display_name": "Yasuo",
+      "team_planner_code": 60
+    },
+    {
+      "display_name": "Yone",
+      "team_planner_code": 61
+    },
+    {
+      "display_name": "Yuumi",
+      "team_planner_code": 62
+    },
+    {
+      "display_name": "Zilean",
+      "team_planner_code": 63
+    },
+    {
+      "display_name": "Brand",
+      "team_planner_code": 66
+    },
+    {
+      "display_name": "Tryndamere",
+      "team_planner_code": 67
+    },
+    {
+      "display_name": "Jarvan IV",
+      "team_planner_code": 68
+    },
+    {
+      "display_name": "Fiora",
+      "team_planner_code": 70
+    },
+    {
+      "display_name": "Tahm Kench",
+      "team_planner_code": 71
+    },
+    {
+      "display_name": "Jax",
+      "team_planner_code": 72
+    },
+    {
+      "display_name": "Katarina",
+      "team_planner_code": 73
+    },
+    {
+      "display_name": "Rakan",
+      "team_planner_code": 74
+    },
+    {
+      "display_name": "Braum",
+      "team_planner_code": 75
+    }
+  ],
+  "TFTSet17": [
+    {
+      "display_name": "Miss Fortune",
+      "team_planner_code": 1
+    },
+    {
+      "display_name": "Akali",
+      "team_planner_code": 13
+    },
+    {
+      "display_name": "Briar",
+      "team_planner_code": 14
+    },
+    {
+      "display_name": "Bel'Veth",
+      "team_planner_code": 15
+    },
+    {
+      "display_name": "Aurora",
+      "team_planner_code": 16
+    },
+    {
+      "display_name": "Illaoi",
+      "team_planner_code": 17
+    },
+    {
+      "display_name": "Jinx",
+      "team_planner_code": 18
+    },
+    {
+      "display_name": "Fiora",
+      "team_planner_code": 19
+    },
+    {
+      "display_name": "Meepsie",
+      "team_planner_code": 20
+    },
+    {
+      "display_name": "Fizz",
+      "team_planner_code": 21
+    },
+    {
+      "display_name": "Veigar",
+      "team_planner_code": 22
+    },
+    {
+      "display_name": "Gnar",
+      "team_planner_code": 23
+    },
+    {
+      "display_name": "Rammus",
+      "team_planner_code": 24
+    },
+    {
+      "display_name": "Corki",
+      "team_planner_code": 25
+    },
+    {
+      "display_name": "Poppy",
+      "team_planner_code": 26
+    },
+    {
+      "display_name": "Caitlyn",
+      "team_planner_code": 27
+    },
+    {
+      "display_name": "Bard",
+      "team_planner_code": 28
+    },
+    {
+      "display_name": "Aatrox",
+      "team_planner_code": 29
+    },
+    {
+      "display_name": "Maokai",
+      "team_planner_code": 30
+    },
+    {
+      "display_name": "Kindred",
+      "team_planner_code": 31
+    },
+    {
+      "display_name": "Kai'sa",
+      "team_planner_code": 32
+    },
+    {
+      "display_name": "Rhaast",
+      "team_planner_code": 33
+    },
+    {
+      "display_name": "Karma",
+      "team_planner_code": 34
+    },
+    {
+      "display_name": "Jhin",
+      "team_planner_code": 35
+    },
+    {
+      "display_name": "Urgot",
+      "team_planner_code": 36
+    },
+    {
+      "display_name": "Pantheon",
+      "team_planner_code": 37
+    },
+    {
+      "display_name": "Aurelion Sol",
+      "team_planner_code": 38
+    },
+    {
+      "display_name": "Galio",
+      "team_planner_code": 39
+    },
+    {
+      "display_name": "Sona",
+      "team_planner_code": 41
+    },
+    {
+      "display_name": "Talon",
+      "team_planner_code": 42
+    },
+    {
+      "display_name": "Twisted Fate",
+      "team_planner_code": 43
+    },
+    {
+      "display_name": "Jax",
+      "team_planner_code": 44
+    },
+    {
+      "display_name": "Pyke",
+      "team_planner_code": 45
+    },
+    {
+      "display_name": "Viktor",
+      "team_planner_code": 46
+    },
+    {
+      "display_name": "Master Yi",
+      "team_planner_code": 47
+    },
+    {
+      "display_name": "Lulu",
+      "team_planner_code": 48
+    },
+    {
+      "display_name": "Gragas",
+      "team_planner_code": 49
+    },
+    {
+      "display_name": "Samira",
+      "team_planner_code": 50
+    },
+    {
+      "display_name": "Teemo",
+      "team_planner_code": 51
+    },
+    {
+      "display_name": "Nasus",
+      "team_planner_code": 52
+    },
+    {
+      "display_name": "Gwen",
+      "team_planner_code": 53
+    },
+    {
+      "display_name": "Ornn",
+      "team_planner_code": 54
+    },
+    {
+      "display_name": "Nami",
+      "team_planner_code": 55
+    },
+    {
+      "display_name": "Blitzcrank",
+      "team_planner_code": 56
+    },
+    {
+      "display_name": "Nunu & Willump",
+      "team_planner_code": 57
+    },
+    {
+      "display_name": "Vex",
+      "team_planner_code": 58
+    },
+    {
+      "display_name": "Shen",
+      "team_planner_code": 59
+    },
+    {
+      "display_name": "Riven",
+      "team_planner_code": 60
+    },
+    {
+      "display_name": "Milio",
+      "team_planner_code": 61
+    },
+    {
+      "display_name": "Ezreal",
+      "team_planner_code": 62
+    },
+    {
+      "display_name": "Xayah",
+      "team_planner_code": 63
+    },
+    {
+      "display_name": "Zoe",
+      "team_planner_code": 65
+    },
+    {
+      "display_name": "Leona",
+      "team_planner_code": 66
+    },
+    {
+      "display_name": "Diana",
+      "team_planner_code": 67
+    },
+    {
+      "display_name": "LeBlanc",
+      "team_planner_code": 68
+    },
+    {
+      "display_name": "Cho'Gath",
+      "team_planner_code": 69
+    },
+    {
+      "display_name": "Lissandra",
+      "team_planner_code": 70
+    },
+    {
+      "display_name": "Zed",
+      "team_planner_code": 71
+    },
+    {
+      "display_name": "Mordekaiser",
+      "team_planner_code": 78
+    },
+    {
+      "display_name": "Tahm Kench",
+      "team_planner_code": 79
+    },
+    {
+      "display_name": "Graves",
+      "team_planner_code": 80
+    },
+    {
+      "display_name": "Morgana",
+      "team_planner_code": 88
+    },
+    {
+      "display_name": "Rek'Sai",
+      "team_planner_code": 104
+    }
+  ]
+}
